@@ -42,8 +42,10 @@ Limits: at most 1000 packages in `planBumps`; each `applyPlan` file is at most 1
 
 ## CLI
 
+From a clone built with `npm ci && npm run build`:
+
 ```bash
-node dist/cli.js --bump a=minor --write packages/a/package.json packages/b/package.json
+node dist/bin.js --bump a=minor --write packages/a/package.json packages/b/package.json
 ```
 
 Positional arguments are `package.json` paths. Options: repeated `--bump name=level`, repeatable `--fixed a,b`, `--write`, `--json`. Exit codes: `0` success, `1` domain error, `2` usage error.
